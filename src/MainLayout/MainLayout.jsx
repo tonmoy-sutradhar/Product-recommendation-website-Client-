@@ -10,7 +10,7 @@ const MainLayout = () => {
     <>
       <div>
         <Navbar></Navbar>
-        <div className="min-h-[calc(100vh-301px)] py-2 container mx-auto ">
+        <div className="min-h-[calc(100vh-359px)] py-2 container mx-auto ">
           <Outlet></Outlet>
         </div>
         <Footer></Footer>

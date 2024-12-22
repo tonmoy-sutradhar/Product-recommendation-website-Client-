@@ -1,10 +1,13 @@
-import React from "react";
-import { NavLink } from "react-router-dom";
+import React, { useContext } from "react";
+import { Link, NavLink } from "react-router-dom";
+import { AuthContext } from "../Provider/AuthProvider";
+import logo from "../assets/product-quality.png";
 
 const Navbar = () => {
+  const { user, logOut } = useContext(AuthContext);
   return (
     <>
-      <div className="navbar bg-base-100">
+      <div className="navbar bg-base-100 px-4">
         <div className="navbar-start">
           <div className="dropdown">
             <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -32,7 +35,12 @@ const Navbar = () => {
               <NavLink to="/login">Login</NavLink>
             </ul>
           </div>
-          <a className="btn btn-ghost text-xl">daisyUI</a>
+          <Link to="/" className="flex items-center">
+            <img className="w-12 h-12" src={logo} alt="" />
+            <h1 className="btn btn-ghost text-2xl text-blue-800">
+              ChoiceGenie
+            </h1>
+          </Link>
         </div>
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal px-1 gap-4">
@@ -41,8 +49,40 @@ const Navbar = () => {
             <NavLink to="/login">Login</NavLink>
           </ul>
         </div>
-        <div className="navbar-end">
-          <a className="btn">Button</a>
+
+        <div className="navbar-end gap-3">
+          {user && user?.email ? (
+            <div className="flex justify-center items-center gap-3">
+              <img
+                title={user?.displayName}
+                className="w-11 rounded-full"
+                src={user?.photoURL}
+                alt="Profile-photo"
+              />
+
+              <button
+                onClick={logOut}
+                className="rounded-full bg-red-500 px-6 py-2 text-white transition-all duration-300 hover:scale-90"
+              >
+                LogOut
+              </button>
+            </div>
+          ) : (
+            <div className="flex justify-center items-center gap-3">
+              <NavLink
+                to="/login"
+                className="rounded-full bg-sky-600 px-6 py-2 text-white transition-all duration-300 hover:scale-90"
+              >
+                Log In
+              </NavLink>
+              <NavLink
+                to="/registration"
+                className="rounded-full bg-sky-600 px-6 py-2 text-white transition-all duration-300 hover:scale-90"
+              >
+                Register
+              </NavLink>
+            </div>
+          )}
         </div>
       </div>
     </>

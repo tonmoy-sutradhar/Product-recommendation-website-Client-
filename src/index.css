@@ -1,3 +1,11 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+html {
+  overflow: scroll;
+}
+a.active {
+  color: rgb(245, 180, 69);
+  text-decoration: underline;
+}

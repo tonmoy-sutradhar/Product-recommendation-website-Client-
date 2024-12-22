@@ -1,5 +1,5 @@
 import React, { useContext, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { IoMdEyeOff } from "react-icons/io";
 import { IoEyeSharp } from "react-icons/io5";
 import { AuthContext } from "../Provider/AuthProvider";
@@ -12,7 +12,7 @@ const Registration = () => {
   const [err, setErr] = useState("");
   const [success, setSuccess] = useState(false);
   const [showPassword, setShowPassword] = useState(false);
-  // const navigate = useNavigate();
+  const navigate = useNavigate();
   // ------------------------HandleSubmit--------------------------------
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -59,7 +59,7 @@ const Registration = () => {
         setUser(user);
         setSuccess(true);
         toast.success("Sign up successfully.");
-        console.log(user);
+        navigate("/");
       })
       .catch((error) => {
         console.log("ERROR IN REGISTER --", error.message);
@@ -83,9 +83,6 @@ const Registration = () => {
               <h2 className="text-5xl font-medium text-blue-500/80">
                 Welcome{" "}
               </h2>
-              {/* <p className="animate-pulse text-sm text-white/60">
-                Product Recommendation System Website
-              </p> */}
 
               <img
                 src="https://cdn.prod.website-files.com/65702cb922266947aed0df47/6756d4bfc3379cf09528b705_65702cb922266947aed0e72e_product_recomendation_engine.png"
@@ -160,7 +157,7 @@ const Registration = () => {
                 className="uppercase w-[80%] rounded-lg bg-blue-400 px-6 py-2 font-medium text-white outline-none hover:bg-blue-500 md:w-[60%]"
                 type="submit"
               >
-                Submit
+                Sign Up
               </button>
             </form>
 
@@ -170,18 +167,29 @@ const Registration = () => {
               <hr className="flex-1 border-blue-400" />
             </div>
 
-            <button className="group mx-auto flex h-[50px] w-fit items-center overflow-hidden rounded-full shadow-md outline-none ring-1 ring-blue-400">
+            <button
+              type="button"
+              onClick={() => {
+                GoogleLogin()
+                  .then(() => {
+                    toast.success("Google login successful");
+                    navigate("/");
+                  })
+                  .catch((error) => {
+                    toast.warning(error.message);
+                  });
+              }}
+              className="group mx-auto flex h-[50px] w-fit items-center overflow-hidden rounded-full shadow-md outline-none ring-1 ring-blue-400"
+            >
               <div className="relative z-20 flex h-full items-center bg-blue-400 px-4 text-lg text-white duration-300 group-hover:bg-transparent group-hover:text-blue-400">
                 Signin with
               </div>
               <span className="flex h-full items-center px-4 text-xl font-bold bg-white text-red-400 duration-300 group-hover:bg-blue-400 group-hover:text-white">
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  viewBox="0 0 32 32"
-                  className="size-5 fill-current"
-                >
-                  <path d="M16.318 13.714v5.484h9.078c-0.37 2.354-2.745 6.901-9.078 6.901-5.458 0-9.917-4.521-9.917-10.099s4.458-10.099 9.917-10.099c3.109 0 5.193 1.318 6.38 2.464l4.339-4.182c-2.786-2.599-6.396-4.182-10.719-4.182-8.844 0-16 7.151-16 16s7.156 16 16 16c9.234 0 15.365-6.49 15.365-15.635 0-1.052-0.115-1.854-0.255-2.651z"></path>
-                </svg>
+                <img
+                  className="w-8 h-8"
+                  src="https://cdn4.iconfinder.com/data/icons/logos-brands-7/512/google_logo-google_icongoogle-512.png"
+                  alt=""
+                />
               </span>
             </button>
           </div>

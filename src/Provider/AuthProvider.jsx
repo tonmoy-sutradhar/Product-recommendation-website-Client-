@@ -119,31 +119,10 @@ const AuthProvider = ({ children }) => {
   const [loading, setLoading] = useState(true);
   const provider = new GoogleAuthProvider();
 
-  // const createNewUser = (email, password) => {
-  //   setLoading(true);
-  //   return createUserWithEmailAndPassword(auth, email, password)
-  //     .then((userCredential) => {
-  //       setLoading(false);
-  //       console.log("User created:", userCredential.user);
-  //     })
-  //     .catch((error) => {
-  //       setLoading(false);
-  //       console.error("Error creating user:", error.message);
-  //     });
-  // };
-
   const createNewUser = (email, password) => {
     setLoading(true);
     return createUserWithEmailAndPassword(auth, email, password);
   };
-  // const createNewUser = async (email, password) => {
-  //   setLoading(true);
-  //   try {
-  //     return await createUserWithEmailAndPassword(auth, email, password);
-  //   } finally {
-  //     setLoading(false);
-  //   }
-  // };
 
   // Observer set----->>
   useEffect(() => {
