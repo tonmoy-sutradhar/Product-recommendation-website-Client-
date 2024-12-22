@@ -3,6 +3,7 @@ import MainLayout from "../MainLayout/MainLayout";
 import Home from "../Pages/Home";
 import Registration from "../Pages/Registration";
 import Login from "../Pages/Login";
+import AddQuires from "../Pages/AddQuires";
 
 const router = createBrowserRouter([
   {
@@ -20,6 +21,10 @@ const router = createBrowserRouter([
       {
         path: "/login",
         element: <Login></Login>,
+      },
+      {
+        path: "/addQuires",
+        element: <AddQuires></AddQuires>,
       },
     ],
   },
