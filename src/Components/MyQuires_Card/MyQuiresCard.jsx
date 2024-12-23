@@ -9,7 +9,7 @@ const MyQuiresCard = ({ quire }) => {
     productName,
     _id,
   } = quire;
-  console.log(quire);
+  // console.log(quire);
   return (
     <>
       {/* <div className="w-full max-w-[340px] space-y-3 rounded-xl bg-white p-4 shadow-lg dark:bg-[#18181B]">
@@ -87,7 +87,7 @@ const MyQuiresCard = ({ quire }) => {
               View Details
             </button>
           </Link>
-          <Link>
+          <Link to={`/updateQuires/${_id}`}>
             <button className="w-full rounded-lg bg-lime-500 px-6 py-2 text-[12px] font-semibold text-white hover:bg-slate-900 sm:text-sm md:text-base">
               Update
             </button>
