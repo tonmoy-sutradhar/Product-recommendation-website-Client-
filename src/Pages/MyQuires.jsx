@@ -1,0 +1,42 @@
+import axios from "axios";
+import React, { useContext, useEffect, useState } from "react";
+import { AuthContext } from "../Provider/AuthProvider";
+import MyQuiresCard from "../Components/MyQuires_Card/MyQuiresCard";
+
+const MyQuires = () => {
+  const { user } = useContext(AuthContext);
+  const [quires, setQuires] = useState([]);
+
+  useEffect(() => {
+    allMyQuires();
+  }, [user?.email]);
+
+  const allMyQuires = async () => {
+    const { data } = await axios.get(
+      `${import.meta.env.VITE_API_URL}/my-quires/${user?.email}`
+    );
+    setQuires(data);
+  };
+
+  return (
+    <>
+      <div className="ml-10 mb-3">
+        <p className="text-xl">
+          User Name: <span className="text-blue-500">{user?.displayName}</span>
+        </p>
+        <h1 className="text-xl">
+          User Email: <span className="text-blue-500">{user?.email}</span>
+        </h1>
+      </div>
+      <div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 px-9">
+          {quires.map((quire) => (
+            <MyQuiresCard key={quire._id} quire={quire}></MyQuiresCard>
+          ))}
+        </div>
+      </div>
+    </>
+  );
+};
+
+export default MyQuires;

@@ -24,9 +24,9 @@ const AddQuires = () => {
       queryTitle,
       boycottReason,
       userInfo: {
-        userEmail: user.email,
-        userName: user.displayName,
-        userPhoto: user.photoURL,
+        userEmail: user?.email,
+        userName: user?.displayName,
+        userPhoto: user?.photoURL,
       },
       recommendationCount: 0,
       currentData: startDate,
@@ -86,7 +86,7 @@ const AddQuires = () => {
             </div>
 
             <div className="flex flex-col">
-              <label className="text-gray-700">Query Title</label>
+              <label className="text-gray-700">Recommended product</label>
               <input
                 type="text"
                 name="queryTitle"

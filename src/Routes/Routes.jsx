@@ -4,6 +4,9 @@ import Home from "../Pages/Home";
 import Registration from "../Pages/Registration";
 import Login from "../Pages/Login";
 import AddQuires from "../Pages/AddQuires";
+import MyQuires from "../Pages/MyQuires";
+import AllQuires from "../Pages/AllQuires";
+import ViewDetailsQuires from "../Components/ViewDetailsQuires.jsx/ViewDetailsQuires";
 
 const router = createBrowserRouter([
   {
@@ -25,6 +28,18 @@ const router = createBrowserRouter([
       {
         path: "/addQuires",
         element: <AddQuires></AddQuires>,
+      },
+      {
+        path: "/myQuires",
+        element: <MyQuires></MyQuires>,
+      },
+      {
+        path: "/allQuires",
+        element: <AllQuires></AllQuires>,
+      },
+      {
+        path: "/viewDetailsQuires/:id",
+        element: <ViewDetailsQuires></ViewDetailsQuires>,
       },
     ],
   },

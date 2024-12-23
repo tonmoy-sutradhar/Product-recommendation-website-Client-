@@ -31,8 +31,9 @@ const Navbar = () => {
               className="menu menu-sm gap-4 dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow"
             >
               <NavLink to="/">Home</NavLink>
+              <NavLink to="/allQuires">All Quires</NavLink>
               <NavLink to="/addQuires">Add Quires</NavLink>
-              <NavLink to="/login">Login</NavLink>
+              <NavLink to="/myQuires">My Quires</NavLink>
             </ul>
           </div>
           <Link to="/" className="flex items-center">
@@ -46,7 +47,8 @@ const Navbar = () => {
           <ul className="menu menu-horizontal px-1 gap-4">
             <NavLink to="/">Home</NavLink>
             <NavLink to="/addQuires">Add Quires</NavLink>
-            <NavLink to="/login">Login</NavLink>
+            <NavLink to="/allQuires">All Quires</NavLink>
+            <NavLink to="/myQuires">My Quires</NavLink>
           </ul>
         </div>
 
