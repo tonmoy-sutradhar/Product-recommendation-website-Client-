@@ -118,7 +118,7 @@ const UpdateQuires = () => {
 
             <div className="flex justify-center">
               <button
-                type="submit"
+                type="update"
                 className="bg-blue-600 text-white py-3 px-6 rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-400"
               >
                 Update Query

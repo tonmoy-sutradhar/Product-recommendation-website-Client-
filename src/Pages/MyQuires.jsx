@@ -31,7 +31,11 @@ const MyQuires = () => {
       <div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 px-9">
           {quires.map((quire) => (
-            <MyQuiresCard key={quire._id} quire={quire}></MyQuiresCard>
+            <MyQuiresCard
+              key={quire._id}
+              quire={quire}
+              setQuires={setQuires}
+            ></MyQuiresCard>
           ))}
         </div>
       </div>

@@ -34,13 +34,12 @@ const ViewDetailsQuires = () => {
         <div className="max-w-5xl bg-white rounded-lg shadow-md overflow-hidden flex flex-col md:flex-row">
           <div className="md:w-1/2 p-6 flex justify-center">
             <img
-              src={productImgUrl} // Replace with actual image URL
+              src={productImgUrl}
               alt="Whiskas Dry Adult Dewasa 7+"
               className="w-full max-w-xs object-contain"
             />
           </div>
 
-          {/* Right Section: Product Details */}
           <div className="md:w-1/2 p-6">
             <h2 className="text-2xl font-bold text-gray-800">
               Product Name: <span className="text-blue-500">{productName}</span>
@@ -51,7 +50,6 @@ const ViewDetailsQuires = () => {
             </p>
             <p className="text-yellow-500 font-bold text-lg mt-1">★★★★★</p>
 
-            {/* Description */}
             <div className="mt-4">
               <h3 className="font-bold text-gray-700">
                 Boycotting Reason Details:
@@ -61,7 +59,6 @@ const ViewDetailsQuires = () => {
               </ul>
             </div>
 
-            {/* Size Options */}
             <div className="mt-6">
               <h3 className="font-bold text-gray-700">
                 Recommend product:{" "}
@@ -69,7 +66,6 @@ const ViewDetailsQuires = () => {
               </h3>
             </div>
 
-            {/* Ingredients */}
             <div className="mt-6">
               <h3 className="font-bold text-gray-700">View the Product:</h3>
               <p className="text-sm text-gray-600 mt-1">

@@ -1,6 +1,8 @@
+import axios from "axios";
 import { Link } from "react-router-dom";
+import Swal from "sweetalert2";
 
-const MyQuiresCard = ({ quire }) => {
+const MyQuiresCard = ({ quire, setQuires }) => {
   const {
     boycottReason,
     queryTitle,
@@ -9,7 +11,38 @@ const MyQuiresCard = ({ quire }) => {
     productName,
     _id,
   } = quire;
-  // console.log(quire);
+
+  const handleDelete = async (id) => {
+    Swal.fire({
+      title: "Are you sure?",
+      text: "You won't be able to revert this!",
+      icon: "warning",
+      showCancelButton: true,
+      confirmButtonColor: "#3085d6",
+      cancelButtonColor: "#d33",
+      confirmButtonText: "Yes, delete it!",
+    }).then(async (result) => {
+      if (result.isConfirmed) {
+        const response = await axios.delete(
+          `${import.meta.env.VITE_API_URL}/quires-delete/${id}`
+        );
+        const { data } = response;
+        // setQuires(data);
+
+        if (data.deletedCount > 0) {
+          Swal.fire({
+            title: "Deleted!",
+            text: "Your file has been deleted.",
+            icon: "success",
+          });
+          setQuires((prevQuires) =>
+            prevQuires.filter((quire) => quire._id !== id)
+          );
+        }
+      }
+    });
+  };
+
   return (
     <>
       {/* <div className="w-full max-w-[340px] space-y-3 rounded-xl bg-white p-4 shadow-lg dark:bg-[#18181B]">
@@ -94,7 +127,10 @@ const MyQuiresCard = ({ quire }) => {
           </Link>
           <Link>
             {" "}
-            <button className="w-full rounded-lg bg-red-500 px-6 py-2 text-[12px] font-semibold text-white hover:bg-slate-900 sm:text-sm md:text-base">
+            <button
+              onClick={() => handleDelete(_id)}
+              className="w-full rounded-lg bg-red-500 px-6 py-2 text-[12px] font-semibold text-white hover:bg-slate-900 sm:text-sm md:text-base"
+            >
               Delete
             </button>
           </Link>
