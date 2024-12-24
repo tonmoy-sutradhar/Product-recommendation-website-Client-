@@ -23,10 +23,10 @@ const AddQuires = () => {
       productImgUrl,
       queryTitle,
       boycottReason,
-      userInfo: {
-        userEmail: user?.email,
-        userName: user?.displayName,
-        userPhoto: user?.photoURL,
+      recommendInfo: {
+        recommendEmail: user?.email,
+        recommendName: user?.displayName,
+        recommendPhoto: user?.photoURL,
       },
       recommendationCount: 0,
       currentData: startDate,

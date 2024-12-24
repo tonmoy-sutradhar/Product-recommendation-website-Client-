@@ -8,6 +8,7 @@ import MyQuires from "../Pages/MyQuires";
 import AllQuires from "../Pages/AllQuires";
 import ViewDetailsQuires from "../Components/ViewDetailsQuires.jsx/ViewDetailsQuires";
 import UpdateQuires from "../Components/UpdateQuires/UpdateQuires";
+import QuiresDetails from "../Pages/QuiresDetails";
 
 const router = createBrowserRouter([
   {
@@ -45,6 +46,10 @@ const router = createBrowserRouter([
       {
         path: "/updateQuires/:id",
         element: <UpdateQuires></UpdateQuires>,
+      },
+      {
+        path: "/quiresDetails/:id",
+        element: <QuiresDetails></QuiresDetails>,
       },
     ],
   },

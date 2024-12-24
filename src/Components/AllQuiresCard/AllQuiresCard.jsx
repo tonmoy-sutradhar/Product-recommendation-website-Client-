@@ -12,15 +12,15 @@ const AllQuiresCard = ({ quires }) => {
   } = quires;
   return (
     <div>
-      <div className="w-full max-w-md space-y-4 rounded-lg bg-white p-5 shadow-lg dark:bg-[#18181B]">
+      <div className="w-full mx-auto  space-y-4 rounded-lg bg-white p-5 shadow-lg dark:bg-[#18181B]">
         <div className="flex flex-col space-y-1.5">
           <h3 className="text-2xl text-white font-semibold ">
             Product Name:
-            <span className="text-blue-500">{productName}</span>
+            <span className="text-blue-500"> {productName}</span>
           </h3>
           <p className="text-sm text-gray-500 dark:text-white/60">
             Boycotting Reason:{" "}
-            <span className="text-white">{boycottReason}</span>
+            <span className="text-white"> {boycottReason}</span>
           </p>
         </div>
         <div className="flex items-end justify-between">
@@ -29,7 +29,7 @@ const AllQuiresCard = ({ quires }) => {
           </h2>
           <p className="rounded-lg bg-gray-800 p-2 text-center text-sm text-white">
             Brand:
-            <span className="text-lime-500">{productBrand}</span>
+            <span className="text-lime-500"> {productBrand}</span>
           </p>
         </div>
         <img
@@ -40,9 +40,8 @@ const AllQuiresCard = ({ quires }) => {
           alt="Product Image"
         />
 
-        {/* to={`/viewDetailsQuires/${_id}`} */}
-        <Link>
-          <button className="w-full rounded-lg bg-lime-500 px-6 py-2 text-[12px] font-semibold text-white hover:bg-slate-900 sm:text-sm md:text-base">
+        <Link to={`/quiresDetails/${_id}`}>
+          <button className="w-full rounded-lg bg-lime-500 px-6 py-2 mt-5 text-[12px] font-semibold text-white hover:bg-slate-900 sm:text-sm md:text-base">
             Recommend
           </button>
         </Link>
