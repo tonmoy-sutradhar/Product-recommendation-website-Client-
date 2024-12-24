@@ -34,6 +34,7 @@ const Navbar = () => {
               <NavLink to="/allQuires">All Quires</NavLink>
               <NavLink to="/addQuires">Add Quires</NavLink>
               <NavLink to="/myQuires">My Quires</NavLink>
+              <NavLink to="/allRecommended">All Recommended</NavLink>
             </ul>
           </div>
           <Link to="/" className="flex items-center">
@@ -49,6 +50,7 @@ const Navbar = () => {
             <NavLink to="/addQuires">Add Quires</NavLink>
             <NavLink to="/allQuires">All Quires</NavLink>
             <NavLink to="/myQuires">My Quires</NavLink>
+            <NavLink to="/allRecommended">All Recommended</NavLink>
           </ul>
         </div>
 

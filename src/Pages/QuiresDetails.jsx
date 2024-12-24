@@ -5,6 +5,7 @@ import axios from "axios";
 import DatePicker from "react-datepicker";
 import "react-datepicker/dist/react-datepicker.css";
 import { format } from "date-fns";
+import { toast } from "react-toastify";
 
 const QuiresDetails = () => {
   // const navi = useNavigate();
@@ -40,11 +41,16 @@ const QuiresDetails = () => {
     e.preventDefault();
 
     const form = e.target;
-    const price = form.price.value;
-    const email = user?.email;
-    const comment = form.comment.value;
-    const jobId = _id;
-    const deadline = startDate;
+    const rTitle = form.rTitle.value;
+    const rProductName = form.rProductName.value;
+    const rReason = form.rReason.value;
+    const rProductImage = form.rProductImage.value;
+    const queryId = _id;
+    const queryTi = queryTitle;
+    const queryPrName = productName;
+    const uEmail = user?.email;
+    const uName = user?.displayName;
+    // console.log(rTitle, rProductImage, rProductName, rTitle, rReason);
 
     // Bid user validation
     // if (user?.email === recommendInfo?.email) {
@@ -66,29 +72,35 @@ const QuiresDetails = () => {
     //   return toast.error("Offered deadline cross in seller deadline.");
     // }
 
-    // const bidData = {
-    //   price,
-    //   email,
-    //   comment,
-    //   deadline: startDate,
-    //   jobId,
-    //   job_title,
-    //   category,
-    //   status: "Pending",
-    //   buyer: buyer?.email,
-    // };
-    // console.table(bidData);
+    const recommendData = {
+      uName,
+      uEmail,
+      productName,
+      queryTitle,
+      queryId,
+      rProductImage,
+      rReason,
+      rTitle,
+      rProductName,
+      currentDate: startDate,
+      rName: recommendInfo?.recommendName,
+      rEmail: recommendInfo?.recommendEmail,
+    };
+    console.table(recommendData);
 
-    // try {
-    //   await axios.post(`${import.meta.env.VITE_API_URL}/add-bid`, bidData);
-    //   form.reset();
-    //   // navi("/my-bids");
-    //   toast.success("Bid Successful!!");
-    // } catch (err) {
-    //   console.log(err);
-    //   // Backend side theke err data paour jonno --> err?.rresponse?.data use korci
-    //   toast.error(err?.response?.data);
-    // }
+    try {
+      await axios.post(
+        `${import.meta.env.VITE_API_URL}/add-recommended`,
+        recommendData
+      );
+      form.reset();
+      // navi("/my-bids");
+      toast.success("Recommended added Successful!!");
+    } catch (err) {
+      console.log(err);
+      // Backend side theke err data paour jonno --> err?.rresponse?.data use korci
+      toast.error(err?.response?.data);
+    }
   };
 
   return (
@@ -152,7 +164,6 @@ const QuiresDetails = () => {
                   Recommendation Title
                 </label>
                 <input
-                  id="price"
                   type="text"
                   name="rTitle"
                   required
@@ -166,7 +177,7 @@ const QuiresDetails = () => {
                 </label>
                 <input
                   id="comment"
-                  name="comment"
+                  name="rProductName"
                   type="text"
                   className="block w-full px-4 py-2 mt-2 text-gray-700 bg-white border border-gray-200 rounded-md   focus:border-blue-400 focus:ring-blue-300 focus:ring-opacity-40  focus:outline-none focus:ring"
                 />
@@ -177,7 +188,7 @@ const QuiresDetails = () => {
                 </label>
                 <input
                   id="comment"
-                  name="comment"
+                  name="rProductImage"
                   type="text"
                   className="block w-full px-4 py-2 mt-2 text-gray-700 bg-white border border-gray-200 rounded-md   focus:border-blue-400 focus:ring-blue-300 focus:ring-opacity-40  focus:outline-none focus:ring"
                 />
@@ -188,7 +199,7 @@ const QuiresDetails = () => {
                 </label>
                 <input
                   id="comment"
-                  name="comment"
+                  name="rReason"
                   type="text"
                   className="block w-full px-4 py-2 mt-2 text-gray-700 bg-white border border-gray-200 rounded-md   focus:border-blue-400 focus:ring-blue-300 focus:ring-opacity-40  focus:outline-none focus:ring"
                 />
@@ -218,7 +229,7 @@ const QuiresDetails = () => {
               type="submit"
               className="px-8 py-2.5 leading-5 text-white transition-colors duration-300 transform bg-lime-400 rounded-md hover:bg-gray-600 focus:outline-none focus:bg-gray-600"
             >
-              Place Bid
+              Submit
             </button>
           </div>
         </form>
