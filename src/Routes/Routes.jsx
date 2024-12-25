@@ -10,11 +10,14 @@ import ViewDetailsQuires from "../Components/ViewDetailsQuires.jsx/ViewDetailsQu
 import UpdateQuires from "../Components/UpdateQuires/UpdateQuires";
 import QuiresDetails from "../Pages/QuiresDetails";
 import AllRecommended from "../Pages/AllRecommended";
+import MyRecommended from "../Pages/MyRecommended";
+import ErrorPage from "../Pages/ErrorPage";
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: <MainLayout></MainLayout>,
+    errorElement: <ErrorPage></ErrorPage>,
     children: [
       {
         path: "/",
@@ -55,6 +58,10 @@ const router = createBrowserRouter([
       {
         path: "/allRecommended",
         element: <AllRecommended></AllRecommended>,
+      },
+      {
+        path: "/myRecommended",
+        element: <MyRecommended></MyRecommended>,
       },
     ],
   },

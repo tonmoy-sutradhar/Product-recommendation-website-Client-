@@ -1,5 +1,6 @@
 const AllRecommendedCard = ({ reco }) => {
   const {
+    productName,
     currentDate,
     rProductName,
     rTitle,
@@ -18,6 +19,10 @@ const AllRecommendedCard = ({ reco }) => {
           <p className="text-gray-500">
             Date: <span className="text-black">{currentDate}</span>
           </p>
+          <h1 className="text-gray-500">
+            Actual product name:{" "}
+            <span className="text-black">{productName}</span>
+          </h1>
           <h1 className="text-gray-500">
             Recommended product name:{" "}
             <span className="text-black">{rProductName}</span>
