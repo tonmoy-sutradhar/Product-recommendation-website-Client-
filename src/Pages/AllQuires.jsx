@@ -49,7 +49,7 @@ const AllQuires = () => {
             onChange={(e) => setSearch(e.target.value)}
             value={search}
             placeholder="Search a quire"
-            aria-label="Enter Job Title"
+            aria-label="Enter quire Title"
           />
 
           <button className="px-1 md:px-4 py-3 text-sm font-medium tracking-wider text-gray-100 uppercase transition-colors duration-300 transform bg-blue-400 rounded-md hover:bg-gray-600 focus:bg-gray-600 focus:outline-none">
