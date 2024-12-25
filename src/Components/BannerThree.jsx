@@ -11,7 +11,7 @@ import { Link } from "react-router-dom";
 
 const BannerThree = () => {
   return (
-    <div className="flex flex-col items-center px-4 py-10 bg-gray-50">
+    <div className="flex flex-col items-center px-4 py-10 bg-gray-50 mt-6">
       <div className="flex flex-col lg:flex-row gap-8 w-full max-w-6xl">
         {/* Left Section - Images */}
         <div className="flex  gap-4 lg:w-1/2">
