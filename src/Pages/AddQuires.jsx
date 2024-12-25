@@ -40,10 +40,10 @@ const AddQuires = () => {
       );
       form.reset();
       toast.success("Successfully added Quires.");
-      console.log(response);
+      // console.log(response);
     } catch (error) {
       toast.error(error.message);
-      console.log(error);
+      // console.log(error);
     }
   };
 

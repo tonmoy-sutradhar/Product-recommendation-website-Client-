@@ -62,7 +62,7 @@ const Registration = () => {
         navigate("/");
       })
       .catch((error) => {
-        console.log("ERROR IN REGISTER --", error.message);
+        // console.log("ERROR IN REGISTER --", error.message);
         toast.warning(`Error: ${error.message}`);
         setSuccess(false);
       });

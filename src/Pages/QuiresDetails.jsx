@@ -97,7 +97,7 @@ const QuiresDetails = () => {
       // navi("/my-bids");
       toast.success("Recommended added Successful!!");
     } catch (err) {
-      console.log(err);
+      // console.log(err);
       // Backend side theke err data paour jonno --> err?.rresponse?.data use korci
       toast.error(err?.response?.data);
     }
