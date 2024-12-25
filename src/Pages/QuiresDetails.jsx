@@ -48,8 +48,8 @@ const QuiresDetails = () => {
     const queryId = _id;
     const queryTi = queryTitle;
     const queryPrName = productName;
-    const uEmail = user?.email;
-    const uName = user?.displayName;
+    const email = user?.email;
+    const name = user?.displayName;
     // console.log(rTitle, rProductImage, rProductName, rTitle, rReason);
 
     // Bid user validation
@@ -73,8 +73,8 @@ const QuiresDetails = () => {
     // }
 
     const recommendData = {
-      uName,
-      uEmail,
+      name,
+      email,
       productName,
       queryTitle,
       queryId,

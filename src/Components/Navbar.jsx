@@ -1,10 +1,15 @@
 import React, { useContext } from "react";
-import { Link, NavLink } from "react-router-dom";
+import { Link, NavLink, useNavigate } from "react-router-dom";
 import { AuthContext } from "../Provider/AuthProvider";
 import logo from "../assets/product-quality.png";
 
 const Navbar = () => {
+  const navigate = useNavigate();
   const { user, logOut } = useContext(AuthContext);
+  const handleLogout = async () => {
+    await logOut();
+    navigate("/login");
+  };
   return (
     <>
       <div className="navbar bg-base-100 px-4">
@@ -67,7 +72,7 @@ const Navbar = () => {
               />
 
               <button
-                onClick={logOut}
+                onClick={handleLogout}
                 className="rounded-full bg-red-500 px-6 py-2 text-white transition-all duration-300 hover:scale-90"
               >
                 LogOut

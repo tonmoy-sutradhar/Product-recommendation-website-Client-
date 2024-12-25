@@ -37,6 +37,7 @@ const UpdateQuires = () => {
       productImgUrl,
       queryTitle,
       boycottReason,
+      recommendationCount: quire.recommendationCount,
     };
 
     try {

@@ -8,6 +8,8 @@ const AllRecommendedCard = ({ reco }) => {
     rEmail,
     rName,
     queryId,
+
+    email,
   } = reco;
   return (
     <>
@@ -32,7 +34,7 @@ const AllRecommendedCard = ({ reco }) => {
             <span className="text-black">{rTitle}</span>
           </h1>
           <h1 className="text-gray-500">
-            Recommended email: <span className="text-blue-500">{rEmail}</span>
+            Recommended email: <span className="text-blue-500">{email}</span>
           </h1>
         </div>
       </div>

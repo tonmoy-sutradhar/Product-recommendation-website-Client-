@@ -1,22 +1,29 @@
 import axios from "axios";
 import { useContext, useEffect, useState } from "react";
-import { AuthContext } from "../Provider/AuthProvider";
 import MyRecommendTable from "../Components/MyRecommendTable/MyRecommendTable";
+import { AuthContext } from "../Provider/AuthProvider";
 
 const MyRecommended = () => {
   const { user } = useContext(AuthContext);
   const [recommend, setMyRecommend] = useState([]);
 
   useEffect(() => {
-    fetchAllBids();
+    if (user?.email) {
+      fetchAllBids(user.email);
+    }
   }, [user?.email]);
 
-  const fetchAllBids = async () => {
-    const { data } = await axios.get(
-      `${import.meta.env.VITE_API_URL}/all-recommended/${user?.email}}`
-    );
-    setMyRecommend(data);
+  const fetchAllBids = async (email) => {
+    try {
+      const { data } = await axios.get(
+        `${import.meta.env.VITE_API_URL}/all-recommended/${email}`
+      );
+      setMyRecommend(data);
+    } catch (error) {
+      console.error("Error fetching recommendations:", error);
+    }
   };
+
   return (
     <>
       <div>
@@ -48,6 +55,19 @@ const MyRecommended = () => {
                   recomm={recomm}
                 ></MyRecommendTable>
               ))}
+              {/* {loading ? (
+                <p>Loading recommendations...</p>
+              ) : recommend.length > 0 ? (
+                recommend.map((recomm) => (
+                  <MyRecommendTable
+                    key={recomm.id || recomm.email || recomm.someUniqueField} // Use a unique field from your data
+                    setMyRecommend={setMyRecommend}
+                    recomm={recomm}
+                  />
+                ))
+              ) : (
+                <p>No recommendations available</p>
+              )} */}
             </tbody>
           </table>
         </div>

@@ -17,6 +17,24 @@ const MyQuires = () => {
     );
     setQuires(data);
   };
+  console.log(quires);
+  // console.log(
+  //   "API URL:",
+  //   `${import.meta.env.VITE_API_URL}/my-quires/${user?.email}`
+  // );
+
+  // console.log("User email:", user?.email);
+
+  // useEffect(() => {
+  //   if (user?.email) {
+  //     fetch(
+  //       `${import.meta.env.VITE_API_URL}/all-recommended?email=${user.email}`
+  //     )
+  //       .then((res) => res.json())
+  //       .then((data) => setQuires(data))
+  //       .catch((err) => console.error("Error fetching user equipment:", err));
+  //   }
+  // }, [user?.email]);
 
   return (
     <>
