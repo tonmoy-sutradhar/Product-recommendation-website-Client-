@@ -6,6 +6,7 @@ html {
   overflow: scroll;
 }
 a.active {
-  color: rgb(245, 180, 69);
+  color: rgb(99, 208, 10);
   text-decoration: underline;
+  font-size: large;
 }

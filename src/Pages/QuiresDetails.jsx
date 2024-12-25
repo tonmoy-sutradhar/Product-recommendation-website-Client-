@@ -1,6 +1,6 @@
 import { useContext, useEffect, useState } from "react";
 import { AuthContext } from "../Provider/AuthProvider";
-import { useParams } from "react-router-dom";
+import { useNavigate, useParams } from "react-router-dom";
 import axios from "axios";
 import DatePicker from "react-datepicker";
 import "react-datepicker/dist/react-datepicker.css";
@@ -8,7 +8,7 @@ import { format } from "date-fns";
 import { toast } from "react-toastify";
 
 const QuiresDetails = () => {
-  // const navi = useNavigate();
+  const navi = useNavigate();
   const { user } = useContext(AuthContext);
   const { id } = useParams();
   const [startDate, setStartDate] = useState(new Date());
@@ -94,7 +94,7 @@ const QuiresDetails = () => {
         recommendData
       );
       form.reset();
-      // navi("/my-bids");
+      navi("/myRecommended");
       toast.success("Recommended added Successful!!");
     } catch (err) {
       // console.log(err);
