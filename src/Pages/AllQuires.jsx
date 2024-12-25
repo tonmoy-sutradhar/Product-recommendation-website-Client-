@@ -27,17 +27,6 @@ const AllQuires = () => {
     setSearch("");
   };
 
-  // useEffect(() => {
-  //   allQuires();
-  // }, []);
-
-  // const allQuires = async () => {
-  //   const { data } = await axios.get(
-  //     `${import.meta.env.VITE_API_URL}/all-quires`
-  //   );
-  //   setQuires(data);
-  // };
-  // console.log(quires);
   return (
     <div className="container px-6 mx-auto min-h-[calc(100vh-306px)] flex flex-col">
       <div className="flex flex-col md:flex-row justify-center items-center gap-5">
