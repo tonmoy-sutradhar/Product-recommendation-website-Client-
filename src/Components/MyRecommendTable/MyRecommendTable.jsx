@@ -1,5 +1,7 @@
+import axios from "axios";
 import { MdDelete } from "react-icons/md";
-const MyRecommendTable = ({ recomm }) => {
+import Swal from "sweetalert2";
+const MyRecommendTable = ({ recomm, setMyRecommend }) => {
   const {
     uName,
     uEmail,
@@ -13,7 +15,38 @@ const MyRecommendTable = ({ recomm }) => {
     currentDate,
     rName,
     rEmail,
+    _id,
   } = recomm || {};
+
+  const handleDelete = async (id) => {
+    Swal.fire({
+      title: "Are you sure?",
+      text: "You won't be able to revert this!",
+      icon: "warning",
+      showCancelButton: true,
+      confirmButtonColor: "#3085d6",
+      cancelButtonColor: "#d33",
+      confirmButtonText: "Yes, delete it!",
+    }).then(async (result) => {
+      if (result.isConfirmed) {
+        const response = await axios.delete(
+          `${import.meta.env.VITE_API_URL}/recommend-delete/${id}`
+        );
+        const { data } = response;
+
+        if (data.deletedCount > 0) {
+          Swal.fire({
+            title: "Deleted!",
+            text: "Your file has been deleted.",
+            icon: "success",
+          });
+          setMyRecommend((prevRecommend) =>
+            prevRecommend.filter((recomm) => recomm._id !== id)
+          );
+        }
+      }
+    });
+  };
   return (
     <>
       <tr className="hover:bg-gray-50 border-b transition duration-300">
@@ -33,7 +66,10 @@ const MyRecommendTable = ({ recomm }) => {
         <td className="py-4 px-6 border-b  font-medium">{productName}</td>
         <td className="py-4 px-6 border-b  font-medium">{currentDate}</td>
         <td className="py-4 px-6 border-b text-end">
-          <button className="bg-red-500 hover:scale-110 scale-100 transition-all duration-100 text-white py-2 px-4 rounded-md">
+          <button
+            onClick={() => handleDelete(_id)}
+            className="bg-red-500 hover:scale-110 scale-100 transition-all duration-100 text-white py-2 px-4 rounded-md"
+          >
             <div className="flex items-center gap-1">
               <div>Delete</div>
               <div>

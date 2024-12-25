@@ -42,7 +42,11 @@ const MyRecommended = () => {
             </thead>
             <tbody>
               {recommend.map((recomm, indx) => (
-                <MyRecommendTable key={indx} recomm={recomm}></MyRecommendTable>
+                <MyRecommendTable
+                  key={indx}
+                  setMyRecommend={setMyRecommend}
+                  recomm={recomm}
+                ></MyRecommendTable>
               ))}
             </tbody>
           </table>
