@@ -4,7 +4,7 @@
 
 ## Live Link
 
-- [Product Recommendation System ](https://sports-equipment-store-7388b.web.app/)
+- [Product Recommendation System ](https://product-recommendation-s-a2da4.web.app/)
 
 ## Website Details
 
