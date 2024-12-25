@@ -61,7 +61,7 @@ const ViewDetailsQuires = () => {
 
             <div className="mt-6">
               <h3 className="font-bold text-gray-700">
-                Recommend product:{" "}
+                Query title:{" "}
                 <span className="text-blue-500"> {queryTitle}</span>
               </h3>
             </div>

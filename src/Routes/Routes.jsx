@@ -12,6 +12,7 @@ import QuiresDetails from "../Pages/QuiresDetails";
 import AllRecommended from "../Pages/AllRecommended";
 import MyRecommended from "../Pages/MyRecommended";
 import ErrorPage from "../Pages/ErrorPage";
+import PrivateRoute from "./PrivateRoute";
 
 const router = createBrowserRouter([
   {
@@ -33,11 +34,19 @@ const router = createBrowserRouter([
       },
       {
         path: "/addQuires",
-        element: <AddQuires></AddQuires>,
+        element: (
+          <PrivateRoute>
+            <AddQuires></AddQuires>
+          </PrivateRoute>
+        ),
       },
       {
         path: "/myQuires",
-        element: <MyQuires></MyQuires>,
+        element: (
+          <PrivateRoute>
+            <MyQuires></MyQuires>
+          </PrivateRoute>
+        ),
       },
       {
         path: "/allQuires",
@@ -45,15 +54,27 @@ const router = createBrowserRouter([
       },
       {
         path: "/viewDetailsQuires/:id",
-        element: <ViewDetailsQuires></ViewDetailsQuires>,
+        element: (
+          <PrivateRoute>
+            <ViewDetailsQuires></ViewDetailsQuires>
+          </PrivateRoute>
+        ),
       },
       {
         path: "/updateQuires/:id",
-        element: <UpdateQuires></UpdateQuires>,
+        element: (
+          <PrivateRoute>
+            <UpdateQuires></UpdateQuires>
+          </PrivateRoute>
+        ),
       },
       {
         path: "/quiresDetails/:id",
-        element: <QuiresDetails></QuiresDetails>,
+        element: (
+          <PrivateRoute>
+            <QuiresDetails></QuiresDetails>
+          </PrivateRoute>
+        ),
       },
       {
         path: "/allRecommended",
@@ -61,7 +82,11 @@ const router = createBrowserRouter([
       },
       {
         path: "/myRecommended",
-        element: <MyRecommended></MyRecommended>,
+        element: (
+          <PrivateRoute>
+            <MyRecommended></MyRecommended>
+          </PrivateRoute>
+        ),
       },
     ],
   },

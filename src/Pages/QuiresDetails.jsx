@@ -50,12 +50,11 @@ const QuiresDetails = () => {
     const queryPrName = productName;
     const email = user?.email;
     const name = user?.displayName;
-    // console.log(rTitle, rProductImage, rProductName, rTitle, rReason);
 
     // Bid user validation
-    // if (user?.email === recommendInfo?.email) {
-    //   return toast.error("Action not permitted.");
-    // }
+    if (user?.email === recommendInfo?.recommendEmail) {
+      return toast.error("Action not permitted.");
+    }
 
     // Date validation --->
     // if (compareAsc(new Date(), new Date(deadline)) === 1) {
