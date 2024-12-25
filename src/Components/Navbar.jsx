@@ -10,6 +10,22 @@ const Navbar = () => {
     await logOut();
     navigate("/login");
   };
+
+  const links = (
+    <>
+      <NavLink to="/">Home</NavLink>
+      <NavLink to="/allQuires">All Quires</NavLink>
+      {user && (
+        <>
+          <NavLink to="/addQuires">Add Quires</NavLink>
+          <NavLink to="/myQuires">My Quires</NavLink>
+          <NavLink to="/myRecommended">My Recommended</NavLink>
+        </>
+      )}
+
+      <NavLink to="/allRecommended">All Recommended</NavLink>
+    </>
+  );
   return (
     <>
       <div className="navbar bg-base-100 px-4">
@@ -35,12 +51,7 @@ const Navbar = () => {
               tabIndex={0}
               className="menu menu-sm gap-4 dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow"
             >
-              <NavLink to="/">Home</NavLink>
-              <NavLink to="/allQuires">All Quires</NavLink>
-              <NavLink to="/addQuires">Add Quires</NavLink>
-              <NavLink to="/myQuires">My Quires</NavLink>
-              <NavLink to="/allRecommended">All Recommended</NavLink>
-              <NavLink to="/myRecommended">My Recommended</NavLink>
+              {links}
             </ul>
           </div>
           <Link to="/" className="flex items-center">
@@ -51,14 +62,7 @@ const Navbar = () => {
           </Link>
         </div>
         <div className="navbar-center hidden lg:flex">
-          <ul className="menu menu-horizontal px-1 gap-4">
-            <NavLink to="/">Home</NavLink>
-            <NavLink to="/addQuires">Add Quires</NavLink>
-            <NavLink to="/allQuires">All Quires</NavLink>
-            <NavLink to="/myQuires">My Quires</NavLink>
-            <NavLink to="/allRecommended">All Recommended</NavLink>
-            <NavLink to="/myRecommended">My Recommended</NavLink>
-          </ul>
+          <ul className="menu menu-horizontal px-1 gap-4">{links}</ul>
         </div>
 
         <div className="navbar-end gap-3">

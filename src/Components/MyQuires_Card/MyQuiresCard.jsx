@@ -44,7 +44,7 @@ const MyQuiresCard = ({ quire, setQuires }) => {
 
   return (
     <>
-      <div className="w-full max-w-md space-y-4 rounded-lg bg-white p-5 shadow-lg dark:bg-[#18181B]">
+      <div className="w-full hover:scale-[1.05] transition-all max-w-md space-y-4 rounded-lg bg-white p-5 shadow-lg dark:bg-[#18181B]">
         <div className="flex flex-col space-y-1.5">
           <h3 className="text-2xl text-white font-semibold ">
             Product Name: <span className="text-blue-500">{productName}</span>

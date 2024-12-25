@@ -7,17 +7,18 @@
 // export default BannerThree;
 
 import React from "react";
+import { Link } from "react-router-dom";
 
 const BannerThree = () => {
   return (
     <div className="flex flex-col items-center px-4 py-10 bg-gray-50">
       <div className="flex flex-col lg:flex-row gap-8 w-full max-w-6xl">
         {/* Left Section - Images */}
-        <div className="flex flex-col gap-4 lg:w-1/2">
+        <div className="flex  gap-4 lg:w-1/2">
           <img
             src="https://wizzy.ai/blog/wp-content/uploads/2021/09/Product-detail-page-1024x541.png"
             alt="Team meeting"
-            className="w-full rounded-lg shadow-md"
+            className="w-full rounded-lg mt-8 mr-8  shadow-md"
           />
           {/* <img
             src="https://wizzy.ai/blog/wp-content/uploads/2021/09/Product-detail-page-1024x541.png"
@@ -30,11 +31,11 @@ const BannerThree = () => {
         <div className="flex flex-col gap-6 lg:w-1/2">
           {/* Stats */}
           <div className="flex gap-8">
-            <div className="text-center">
+            <div className="text-center bg-lime-200 p-1 rounded-lg">
               <h2 className="text-4xl font-bold text-black">10+</h2>
               <p className="text-gray-600">Years of experience</p>
             </div>
-            <div className="text-center">
+            <div className="text-center  bg-blue-200 p-1 rounded-lg">
               <h2 className="text-4xl font-bold text-black">1.2K</h2>
               <p className="text-gray-600">Happy customers</p>
             </div>
@@ -69,9 +70,12 @@ const BannerThree = () => {
           </ul>
 
           {/* CTA Button */}
-          <button className="bg-black text-white px-6 py-2 rounded-lg hover:bg-gray-800">
+          <Link
+            to="/allQuires"
+            className="bg-lime-400 text-center text-white px-6 py-2 rounded-lg hover:bg-gray-800"
+          >
             Discover more
-          </button>
+          </Link>
         </div>
       </div>
     </div>

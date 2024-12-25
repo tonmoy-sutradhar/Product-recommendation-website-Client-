@@ -13,7 +13,7 @@ const AllRecommendedCard = ({ reco }) => {
   } = reco;
   return (
     <>
-      <div className="flex justify-center w-full border-4 border-blue-500 items-center rounded-lg my-3 p-3">
+      <div className="flex hover:scale-[1.05] transition-all justify-center w-full border-4 border-blue-500 items-center rounded-lg my-3 p-3">
         <div className="w-[50%] lg:w-[10%] ">
           <img className="w-[50%] h-[40%]" src={rProductImage} alt="" />
         </div>
