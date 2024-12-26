@@ -36,7 +36,7 @@ const Login = () => {
     // console.log(email, password);
   };
   return (
-    <div className="px-5 my-5 ">
+    <div className="px-5 my-5 mt-16 ">
       <div className=" group mx-auto flex w-full max-w-xl border border-blue-400 bg-white text-blue-400 shadow-lg dark:bg-zinc-900">
         <div className="relative hidden min-h-[110%] w-1/3 overflow-hidden bg-blue-400 sm:block">
           <h1 className="mt-28 bottom-3 right-3 text-right text-xl font-semibold text-white">

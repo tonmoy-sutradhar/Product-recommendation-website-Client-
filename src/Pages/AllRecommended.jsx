@@ -22,7 +22,7 @@ const AllRecommended = () => {
   }, []);
   return (
     <>
-      <div className=" w-[70%] mx-auto">
+      <div className=" w-[70%] mx-auto mt-16">
         {recommend.map((reco) => (
           <AllRecommendedCard key={reco._id} reco={reco}></AllRecommendedCard>
         ))}

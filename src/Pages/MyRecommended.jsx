@@ -27,7 +27,7 @@ const MyRecommended = () => {
   return (
     <>
       <div>
-        <div className="overflow-x-auto px-3">
+        <div className="overflow-x-auto px-3 mt-10 ">
           <table className="w-full shadow-md border mx-auto border-gray-100 my-6">
             <thead>
               <tr className="bg-[#0095FF] text-white">

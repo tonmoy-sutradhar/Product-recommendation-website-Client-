@@ -53,8 +53,8 @@ const AddQuires = () => {
 
   return (
     <>
-      <div className=" w-full bg-gray-100 p-6">
-        <div className="bg-white p-8 rounded-lg shadow-xl  w-[80%] mx-auto">
+      <div className=" w-full bg-gray-100 p-6 mt-10 ">
+        <div className="bg-white p-8 rounded-lg shadow-xl  w-[80%] mx-auto bg-gradient-to-r from-pink-300 via-purple-400 to-indigo-700">
           <h2 className="text-2xl font-bold text-center text-lime-400 mb-6">
             ADD QUERY
           </h2>

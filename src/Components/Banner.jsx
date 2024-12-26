@@ -1,5 +1,6 @@
 // import { motion } from "motion/react";
 import { motion } from "motion/react";
+import { Link } from "react-router-dom";
 const Banner = () => {
   return (
     <div
@@ -61,9 +62,12 @@ const Banner = () => {
             placeholder="Enter your email address"
             className="flex-1 px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500"
           />
-          <button className="bg-green-300 text-black px-6 py-2 rounded-md">
+          <Link
+            to="/allRecommended"
+            className="bg-green-300 text-black px-6 py-2 rounded-md"
+          >
             Get Started!
-          </button>
+          </Link>
         </div>
 
         <div className="flex space-x-6 mt-6">

@@ -28,7 +28,7 @@ const AllQuires = () => {
   };
 
   return (
-    <div className="container px-6 mx-auto min-h-[calc(100vh-306px)] flex flex-col">
+    <div className="container px-6 mx-auto min-h-[calc(100vh-306px)] flex flex-col mt-14">
       <div className="flex flex-col md:flex-row justify-center items-center gap-5">
         <div className="flex p-1 border-blue-500 overflow-hidden border rounded-lg focus-within:ring focus-within:ring-opacity-40 focus-within:border-blue-400 focus-within:ring-blue-300">
           <input

@@ -30,8 +30,8 @@ const ViewDetailsQuires = () => {
 
   return (
     <div>
-      <div className="my-4 bg-gray-50 flex items-center justify-center">
-        <div className="max-w-5xl bg-white rounded-lg shadow-md overflow-hidden flex flex-col md:flex-row">
+      <div className="my-4 bg-gray-50 flex items-center justify-center ">
+        <div className="max-w-5xl bg-white rounded-lg shadow-md overflow-hidden flex flex-col md:flex-row mt-16">
           <div className="md:w-1/2 p-6 flex justify-center">
             <img
               src={productImgUrl}

@@ -19,61 +19,60 @@ Sports equipment store is a responsive sports equipment e-commerce platform that
 <p align="center">
   <strong>Home Page</strong>  
   <br>
-  <img src="https://i.ibb.co.com/rkpVK4h/Screenshot-1057.png" alt="Home Page" width="80%" />
+  <img src="https://i.ibb.co.com/YQPL1sG/Screenshot-1070.png" alt="Home Page" width="80%" />
 </p>
 
 <p align="center">
   <strong>Same Home Page</strong>  
   <br>
-  <img src="https://i.ibb.co.com/LRp7WJS/Screenshot-1048.png" alt="Home Page" width="80%" />
+  <img src="https://i.ibb.co.com/rsQqtt1/Screenshot-1071.png" alt="Home Page" width="80%" />
 </p>
 
 <p align="center">
-  <strong>All Sports Equipment Page</strong>  
+  <strong>All Quires Page</strong>  
   <br>
-  <img src="https://i.ibb.co.com/34LSyTG/Screenshot-1049.png" alt="All Sports Equipment Page" width="80%" />
+  <img src="https://i.ibb.co.com/wwLtnhn/Screenshot-1072.png" alt="All Sports Equipment Page" width="80%" />
 </p>
 
 <p align="center">
-  <strong>Add Sports Equipment Page</strong>  
+  <strong>Add Quires Page</strong>  
   <br>
-  <img src="https://i.ibb.co.com/w76tDgS/Screenshot-1050.png" alt="Add Sports Equipment Page" width="80%" />
+  <img src="https://i.ibb.co.com/cYCQnh4/Screenshot-1073.png" alt="Add Sports Equipment Page" width="80%" />
 </p>
 
 <p align="center">
-  <strong>View Details Equipment</strong>  
+  <strong>My Quires</strong>  
   <br>
-  <img src="https://i.ibb.co.com/26BZh4L/Screenshot-1059.png" alt="View Details Equipment" width="80%" />
+  <img src="https://i.ibb.co.com/hFZ0XYN/Screenshot-1074.png" alt="View Details Equipment" width="80%" />
 </p>
 
 <p align="center">
-  <strong>My Equipment List</strong>  
+  <strong>My Quires View Details</strong>  
   <br>
-  <img src="https://i.ibb.co.com/j5fBwCT/Screenshot-1052.png" alt="My Equipment List" width="80%" />
+  <img src="https://i.ibb.co.com/T2FHXW7/Screenshot-1075.png" alt="My Equipment List" width="80%" />
 </p>
 
 <p align="center">
-  <strong>Update Equipment Page</strong>  
+  <strong>My Recommend query</strong>  
   <br>
-  <img src="https://i.ibb.co.com/Wn7yYXq/Screenshot-1053.png" alt="Update Equipment Page" width="80%" />
+  <img src="https://i.ibb.co.com/hcTm9sN/Screenshot-1076.png" alt="Update Equipment Page" width="80%" />
+</p>
+<p align="center">
+  <strong>All Recommend quires</strong>  
+  <br>
+  <img src="https://i.ibb.co.com/Gcyf7vY/Screenshot-1077.png" alt="Update Equipment Page" width="80%" />
 </p>
 
 <p align="center">
-  <strong>Register Page</strong>  
+  <strong>Registration Page</strong>  
   <br>
-  <img src="https://i.ibb.co.com/gZN2zmS/Screenshot-1054.png" alt="Register Page" width="80%" />
+  <img src="https://i.ibb.co.com/Y2mYcBg/Screenshot-1078.png" alt="Register Page" width="80%" />
 </p>
 
 <p align="center">
   <strong>Login page</strong>  
   <br>
-  <img src="https://i.ibb.co.com/YRz0QHH/Screenshot-1055.png" alt="Login page" width="80%" />
-</p>
-
-<p align="center">
-  <strong>Forgot Password page</strong>  
-  <br>
-  <img src="https://i.ibb.co.com/BL7TrfN/Screenshot-1056.png" alt="Forgot Password page" width="80%" />
+  <img src="https://i.ibb.co.com/z2wq1Wc/Screenshot-1079.png" alt="Login page" width="80%" />
 </p>
 
 # Features
@@ -91,12 +90,11 @@ Sports equipment store is a responsive sports equipment e-commerce platform that
 #### Responsive Design:
 
 - Fully responsive interface for seamless navigation across mobile, tablet, and desktop devices.
-- Integrated dark/light theme toggle for personalized user experience.
 
 #### Advanced Product Features:
 
 - View detailed product information with beautiful design on a private route.
-- Sort products by price (ascending or descending) for better usability.
+- Search products by product name for better usability.
 
 #### Modern UI Elements:
 
@@ -131,7 +129,7 @@ Sports equipment store is a responsive sports equipment e-commerce platform that
 
 #### Database:
 
-- MongoDB: For storing sports equipment data and user-related information.
+- MongoDB: For storing Product Recommendation data and user-related information.
 
 #### Authentication:
 
@@ -139,7 +137,7 @@ Sports equipment store is a responsive sports equipment e-commerce platform that
 
 #### Hosting:
 
-- Netlify / Firebase Hosting: For deploying the client-side application.
+- Firebase Hosting: For deploying the client-side application.
 - Vercel: For deploying the server-side application.
 
 #### Version Control:

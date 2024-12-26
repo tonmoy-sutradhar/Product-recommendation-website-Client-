@@ -39,7 +39,7 @@ const MyQuires = () => {
 
   return (
     <>
-      <div className="ml-10 mb-3">
+      <div className="ml-10 mb-3 mt-16">
         <p className="text-xl">
           User Name: <span className="text-blue-500">{user?.displayName}</span>
         </p>

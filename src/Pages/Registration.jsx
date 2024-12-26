@@ -71,7 +71,7 @@ const Registration = () => {
   // --------------------------------------------------------------------
 
   return (
-    <div className="px-4">
+    <div className="px-4 mt-16">
       <div className="flex h-full items-center justify-center md:p-0">
         <div className="flex h-full w-full overflow-hidden rounded-xl shadow-md">
           <div className="relative hidden items-center justify-center bg-blue-300 md:flex md:w-[50%]">
