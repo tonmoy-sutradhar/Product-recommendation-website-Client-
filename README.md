@@ -1,4 +1,4 @@
-<img src="https://sportsworld.com.bd/wp-content/uploads/2020/10/sport-equipment-concept_1284-13034.jpg" alt="Logo" width="80" height="80" />
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb7OfLC7ojOfb6n7ayxSGQWFBShobg6h13gQ&s" alt="Logo" width="80" height="80" />
 
 # Product Recommendation System Website || Assignment-11-(Category-9)
 
@@ -8,7 +8,9 @@
 
 ## Website Details
 
-Sports equipment store is a responsive sports equipment e-commerce platform that allows users to browse, purchase, and manage sports accessories. Key features include user authentication, a private route for adding and managing equipment, product sorting by price, and a dark/light theme toggle. The site includes a navbar, meaningful footer, slider, and various product display sections, with functionalities like updating and deleting items, all accessible through intuitive interfaces. It integrates Firebase for authentication, MongoDB for data storage, and follows best practices like environment variable usage and unique design.
+- Product Recommendation Platform
+
+This platform allows users to collaborate and explore product alternatives through queries and recommendations. Users can add, update, delete, and view queries, as well as provide and manage recommendations for various products. It features dynamic navigation, responsive design, and secure authentication using Firebase and JWT. The platform includes search functionality, toggling grid layouts, and interactive UI inspired by Envato and similar themes. Backend services are powered by Node.js, Express.js, and MongoDB, with deployment on Vercel. All sensitive credentials are secured via environment variables, ensuring a safe and robust application experience.
 
 ## Authors
 
