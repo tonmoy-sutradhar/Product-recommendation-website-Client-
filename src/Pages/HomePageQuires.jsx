@@ -13,7 +13,7 @@ const HomePageQuires = () => {
         );
         setQuires(data);
       } catch (error) {
-        console.error("Error fetching jobs:", error);
+        console.error("Error fetching :", error);
       }
     };
     fetchAllQuires();
