@@ -1,7 +1,16 @@
+// import { motion } from "motion/react";
+import { motion } from "motion/react";
 const Banner = () => {
   return (
-    <div className="bg-white py-10 mb-7 px-5 md:px-20 flex flex-col md:flex-row items-center justify-between">
-      <div className="md:w-1/2 space-y-4 px-4">
+    <div
+      style={{
+        backgroundImage: `url('https://t4.ftcdn.net/jpg/02/10/45/95/360_F_210459536_XmLDEcKq2DpeNLVmheuWeu9NM9aGKnih.jpg')`,
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+      }}
+      className="bg-white py-10 mt-14 mb-7 px-5 md:px-14 flex flex-col md:flex-row items-center justify-between"
+    >
+      <div className="md:w-1/2 space-y-5 px-4">
         <div className="flex items-center space-x-2">
           <span role="img" aria-label="award" className="text-lg">
             🏆
@@ -11,10 +20,34 @@ const Banner = () => {
           </p>
         </div>
 
-        <h1 className="text-4xl font-bold leading-tight text-gray-900">
+        {/* <h1 className="text-4xl font-bold leading-tight text-gray-900">
           Revolutionizing shopping with{" "}
           <span className="text-green-600">Product Recommendations</span>
-        </h1>
+        </h1> */}
+
+        <motion.h1
+          animate={{ x: 0 }}
+          transition={{
+            duration: 0.4,
+            delay: 1,
+            ease: "linear",
+            // repeat: Infinity,
+          }}
+          className="text-4xl font-bold"
+        >
+          Revolutionizing shopping with{" "}
+          <motion.span
+            transition={{
+              duration: 1.5,
+              delay: 1,
+              ease: "linear",
+              repeat: Infinity,
+            }}
+            animate={{ color: ["#ec2607", "#6210e8", "#14f347"] }}
+          >
+            Product Recommendations
+          </motion.span>
+        </motion.h1>
 
         <p className="text-gray-600 text-lg">
           Discover the power of intelligent product suggestions tailored to your
@@ -62,7 +95,7 @@ const Banner = () => {
           className="rounded-md shadow-lg object-cover w-full"
         />
 
-        <div className="absolute -top-10 -right-5 bg-blue-200 p-4 shadow-md rounded-md">
+        <div className="absolute -top-8 -right-4 bg-blue-200 p-4 shadow-md rounded-md">
           <div className="flex items-center space-x-2">
             <span className="text-green-500 text-2xl">⭐</span>
             <span className="text-green-500 text-xl font-bold">4.8/5.0</span>
