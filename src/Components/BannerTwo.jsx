@@ -96,7 +96,7 @@ const BannerTwo = () => {
         showDots={true}
         ssr={true}
         infinite={true}
-        autoPlay={false}
+        autoPlay={true}
         autoPlaySpeed={2000}
         keyBoardControl={true}
         customTransition="all .5"

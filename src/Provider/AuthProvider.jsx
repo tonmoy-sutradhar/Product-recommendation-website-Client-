@@ -110,6 +110,7 @@ import {
   updateProfile,
 } from "firebase/auth";
 import app from "../Firebase/firebase.config";
+import axios from "axios";
 
 export const AuthContext = createContext();
 export const auth = getAuth(app);
@@ -127,12 +128,35 @@ const AuthProvider = ({ children }) => {
 
   // Observer set----->>
   useEffect(() => {
-    const unSubscribe = onAuthStateChanged(auth, (currentUser) => {
-      setUser(currentUser);
+    const unSubscribe = onAuthStateChanged(auth, async (currentUser) => {
+      console.log("CurrentUser -->>", currentUser);
+
+      if (currentUser?.email) {
+        setUser(currentUser);
+
+        // Jwt token create.
+        const { data } = await axios.post(
+          `${import.meta.env.VITE_API_URL}/jwt`,
+          {
+            email: currentUser?.email,
+          },
+          { withCredentials: true }
+        );
+        console.log(data);
+      } else {
+        setUser(currentUser);
+        const { data } = await axios.get(
+          `${import.meta.env.VITE_API_URL}/logout`,
+
+          { withCredentials: true }
+        );
+        console.log(data);
+      }
+
       setLoading(false);
     });
     return () => {
-      unSubscribe();
+      return unSubscribe();
     };
   }, []);
 
