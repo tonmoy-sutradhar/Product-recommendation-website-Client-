@@ -63,6 +63,7 @@ const AddQuires = () => {
               <label className="text-gray-700">Product Name</label>
               <input
                 type="text"
+                required
                 name="productName"
                 className="mt-2 p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400"
                 placeholder="Enter product name"
@@ -74,6 +75,7 @@ const AddQuires = () => {
               <input
                 type="text"
                 name="productBrand"
+                required
                 className="mt-2 p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400"
                 placeholder="Enter product brand"
               />
@@ -84,6 +86,7 @@ const AddQuires = () => {
               <input
                 type="text"
                 name="productImgUrl"
+                required
                 className="mt-2 p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400"
                 placeholder="Enter image URL"
               />
@@ -94,6 +97,7 @@ const AddQuires = () => {
               <input
                 type="text"
                 name="queryTitle"
+                required
                 className="mt-2 p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400"
                 placeholder="Enter your query title"
               />
@@ -103,6 +107,7 @@ const AddQuires = () => {
               <label className="text-gray-700">Boycotting Reason Details</label>
               <textarea
                 name="boycottReason"
+                required
                 className="mt-2 p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400"
                 placeholder="Why are you boycotting this product?"
                 rows="4"

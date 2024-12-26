@@ -56,8 +56,7 @@ const MyQuiresCard = ({ quire, setQuires }) => {
         </div>
         <div className="flex items-end justify-between">
           <h2 className="text-center text-orange-300  font-medium">
-            Recommend Product:{" "}
-            <span className="text-blue-500">{queryTitle}</span>
+            Query title: <span className="text-blue-500">{queryTitle}</span>
           </h2>
           <p className="rounded-lg bg-gray-800 p-2 text-center text-sm text-white">
             Brand: <span className="text-lime-500">{productBrand}</span>

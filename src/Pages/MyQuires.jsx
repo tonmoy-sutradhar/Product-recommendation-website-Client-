@@ -2,6 +2,7 @@ import axios from "axios";
 import React, { useContext, useEffect, useState } from "react";
 import { AuthContext } from "../Provider/AuthProvider";
 import MyQuiresCard from "../Components/MyQuires_Card/MyQuiresCard";
+import { Link } from "react-router-dom";
 
 const MyQuires = () => {
   const { user } = useContext(AuthContext);
@@ -48,13 +49,26 @@ const MyQuires = () => {
       </div>
       <div>
         <div className="grid grid-cols-1 my-7 mx-auto md:grid-cols-2 lg:grid-cols-3 gap-4  px-9">
-          {quires.map((quire) => (
-            <MyQuiresCard
-              key={quire._id}
-              quire={quire}
-              setQuires={setQuires}
-            ></MyQuiresCard>
-          ))}
+          {quires.length > 0 ? (
+            quires.map((quire) => (
+              <MyQuiresCard
+                key={quire._id}
+                quire={quire}
+                setQuires={setQuires}
+              ></MyQuiresCard>
+            ))
+          ) : (
+            <div className=" ">
+              <h1 className="text-center mb-3 font-bold text-orange-400 mr-10">
+                No queries found. Click the button below to add query!
+              </h1>
+              <Link className="text-start" to="/addQuires">
+                <button className="btn text-start  bg-lime-400">
+                  Add Quires
+                </button>
+              </Link>
+            </div>
+          )}
         </div>
       </div>
     </>

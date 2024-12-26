@@ -19,11 +19,16 @@ const HomePageQuires = () => {
     fetchAllQuires();
   }, []);
   return (
-    <div className="grid grid-cols-1 my-7 mx-auto md:grid-cols-2 lg:grid-cols-3 gap-4  px-9">
-      {quires.map((query, indx) => (
-        <HomePageQureCard key={indx} query={query}></HomePageQureCard>
-      ))}
-    </div>
+    <>
+      <h1 className="text-lime-500 text-center text-4xl font-bold">
+        All Product's
+      </h1>
+      <div className="grid grid-cols-1 my-7 mx-auto md:grid-cols-2 lg:grid-cols-3 gap-4  px-9">
+        {quires.map((query, indx) => (
+          <HomePageQureCard key={indx} query={query}></HomePageQureCard>
+        ))}
+      </div>
+    </>
   );
 };
 

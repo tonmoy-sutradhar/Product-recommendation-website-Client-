@@ -1,7 +1,7 @@
 import { DNA } from "react-loader-spinner";
 
 const Loading = () => {
-  return render(
+  return (
     <div className="flex items-center justify-center w-full min-h-[calc(100vh-305px)]">
       <DNA
         visible={true}

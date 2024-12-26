@@ -96,7 +96,7 @@ const UpdateQuires = () => {
             </div>
 
             <div className="flex flex-col">
-              <label className="text-gray-700">Recommended product</label>
+              <label className="text-gray-700">Query title</label>
               <input
                 type="text"
                 name="queryTitle"
