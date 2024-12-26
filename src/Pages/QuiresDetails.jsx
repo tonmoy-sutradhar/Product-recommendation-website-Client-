@@ -2,9 +2,7 @@ import { useContext, useEffect, useState } from "react";
 import { AuthContext } from "../Provider/AuthProvider";
 import { useNavigate, useParams } from "react-router-dom";
 import axios from "axios";
-import DatePicker from "react-datepicker";
 import "react-datepicker/dist/react-datepicker.css";
-import { format } from "date-fns";
 import { toast } from "react-toastify";
 
 const QuiresDetails = () => {
@@ -56,21 +54,6 @@ const QuiresDetails = () => {
       return toast.error("Action not permitted.");
     }
 
-    // Date validation --->
-    // if (compareAsc(new Date(), new Date(deadline)) === 1) {
-    //   return toast.error("Deadline crossed");
-    // }
-
-    // Price Validation ----.
-    // if (price > parseInt(max_price)) {
-    //   return toast.error("Offer less or at least equal price");
-    // }
-
-    //Offered deadline is within seller deadline Validation --->
-    // if (compareAsc(new Date(startDate), new Date(deadline)) === 1) {
-    //   return toast.error("Offered deadline cross in seller deadline.");
-    // }
-
     const recommendData = {
       name,
       email,
@@ -103,7 +86,7 @@ const QuiresDetails = () => {
   };
 
   return (
-    <div className="flex flex-col md:flex-row justify-around gap-5  items-center min-h-[calc(100vh-306px)] md:max-w-screen-xl mx-auto ">
+    <div className="flex flex-col mt-16 md:flex-row justify-around gap-5  items-center min-h-[calc(100vh-306px)] md:max-w-screen-xl mx-auto ">
       {/* Recommender Information */}
       <div className="flex-1  px-4 py-7 bg-white rounded-md shadow-md md:min-h-[350px]">
         <div>

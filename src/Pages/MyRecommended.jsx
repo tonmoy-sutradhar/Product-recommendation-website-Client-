@@ -55,19 +55,6 @@ const MyRecommended = () => {
                   recomm={recomm}
                 ></MyRecommendTable>
               ))}
-              {/* {loading ? (
-                <p>Loading recommendations...</p>
-              ) : recommend.length > 0 ? (
-                recommend.map((recomm) => (
-                  <MyRecommendTable
-                    key={recomm.id || recomm.email || recomm.someUniqueField} // Use a unique field from your data
-                    setMyRecommend={setMyRecommend}
-                    recomm={recomm}
-                  />
-                ))
-              ) : (
-                <p>No recommendations available</p>
-              )} */}
             </tbody>
           </table>
         </div>

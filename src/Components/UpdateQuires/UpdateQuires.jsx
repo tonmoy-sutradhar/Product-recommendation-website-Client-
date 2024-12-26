@@ -56,10 +56,10 @@ const UpdateQuires = () => {
 
   return (
     <div>
-      <div className="flex justify-center items-center min-h-screen bg-gray-100 p-6">
+      <div className="flex justify-center items-center min-h-screen bg-gray-100 p-6 mt-10">
         <div className="bg-white p-8 rounded-lg shadow-xl max-w-lg w-full">
           <h2 className="text-2xl font-bold text-center text-gray-800 mb-6">
-            Add Query
+            Update Query
           </h2>
           <form onSubmit={handleUpdate} className="space-y-6">
             <div className="flex flex-col">

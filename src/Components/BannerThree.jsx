@@ -1,11 +1,3 @@
-// import React from "react";
-
-// const BannerThree = () => {
-//   return <div></div>;
-// };
-
-// export default BannerThree;
-
 import React from "react";
 import { Link } from "react-router-dom";
 
@@ -20,11 +12,6 @@ const BannerThree = () => {
             alt="Team meeting"
             className="w-full rounded-lg mt-8 mr-8  shadow-md"
           />
-          {/* <img
-            src="https://wizzy.ai/blog/wp-content/uploads/2021/09/Product-detail-page-1024x541.png"
-            alt="Office space"
-            className="w-full rounded-lg shadow-md"
-          /> */}
         </div>
 
         {/* Right Section - Text Content */}
